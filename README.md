@@ -4,7 +4,6 @@
 
 - **Institution:** Vasireddy Venkatadri Institute of Technology (VVIT)
 - **Department:** Department of Artificial Intelligence and Data Science
-- **Batch:** A9
 - **Project Type:** Final-Year B.Tech Capstone Project
 
 ---
