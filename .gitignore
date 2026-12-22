@@ -1,0 +1,57 @@
+# Environments
+.venv/
+venv/
+env/
+.env
+*.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Large binaries, datasets, models, evidence, and outputs
+models/*.pt
+models/*.onnx
+models/*.bin
+models/*.safetensors
+models/dpt-large/
+datasets/raw/
+datasets/processed/
+datasets/extracted/
+datasets/cpu_subset/
+datasets/demo/synthetic_frames/
+datasets/demo/*.mp4
+datasets/demo/*.avi
+evidence/snapshots/*
+evidence/clips/*
+evidence/recordings/*
+results/processed_videos/*
+results/training_runs/
+configs/.ultralytics/
+configs/.matplotlib/
+configs/runtime_settings.json
+uploads/
+*.sqlite
+*.db
+*.db-wal
+*.db-shm
+*.db.bak_*
+*.log
+
+# Keep directory placeholders
+!models/.gitkeep
+!evidence/snapshots/.gitkeep
+!evidence/clips/.gitkeep
+!results/processed_videos/.gitkeep
+!datasets/raw/.gitkeep
+!datasets/processed/.gitkeep

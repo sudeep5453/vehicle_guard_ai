@@ -1,0 +1,50 @@
+{
+  "yolo11n.pt:fixed_2d": {
+    "model": "yolo11n.pt",
+    "spatial_mode": "fixed_2d",
+    "frames": 40,
+    "total_sec": 2.137,
+    "avg_fps": 18.71,
+    "avg_ms_per_frame": 53.44
+  },
+  "yolo11n.pt:adaptive_perspective": {
+    "model": "yolo11n.pt",
+    "spatial_mode": "adaptive_perspective",
+    "frames": 40,
+    "total_sec": 2.002,
+    "avg_fps": 19.98,
+    "avg_ms_per_frame": 50.05
+  },
+  "yolo11n.pt:depth_verification": {
+    "model": "yolo11n.pt",
+    "spatial_mode": "depth_verification",
+    "frames": 40,
+    "total_sec": 33.441,
+    "avg_fps": 1.2,
+    "avg_ms_per_frame": 836.03
+  },
+  "yolo11s.pt:fixed_2d": {
+    "model": "yolo11s.pt",
+    "spatial_mode": "fixed_2d",
+    "frames": 40,
+    "total_sec": 4.24,
+    "avg_fps": 9.43,
+    "avg_ms_per_frame": 106.0
+  },
+  "yolo11s.pt:adaptive_perspective": {
+    "model": "yolo11s.pt",
+    "spatial_mode": "adaptive_perspective",
+    "frames": 40,
+    "total_sec": 4.745,
+    "avg_fps": 8.43,
+    "avg_ms_per_frame": 118.63
+  },
+  "yolo11s.pt:depth_verification": {
+    "model": "yolo11s.pt",
+    "spatial_mode": "depth_verification",
+    "frames": 40,
+    "total_sec": 26.636,
+    "avg_fps": 1.5,
+    "avg_ms_per_frame": 665.89
+  }
+}

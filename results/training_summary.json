@@ -1,0 +1,77 @@
+{
+  "base_model": "yolo11n.pt",
+  "dataset_yaml": "dataset_cpu_subset.yaml",
+  "device": "cpu",
+  "epochs_requested": 5,
+  "epochs_completed": 6,
+  "imgsz": 416,
+  "batch_size": 4,
+  "optimizer": "AdamW",
+  "subset_mode": true,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.0,
+      "val_loss": 62.5114,
+      "map50": 0.0001,
+      "map50_95": 0.0,
+      "precision": 0.0006,
+      "recall": 0.0385
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.0,
+      "val_loss": 12.0588,
+      "map50": 0.0159,
+      "map50_95": 0.0046,
+      "precision": 0.5558,
+      "recall": 0.082
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.0,
+      "val_loss": 14.8276,
+      "map50": 0.0208,
+      "map50_95": 0.0072,
+      "precision": 0.5722,
+      "recall": 0.0923
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.0,
+      "val_loss": 11.9256,
+      "map50": 0.0238,
+      "map50_95": 0.0066,
+      "precision": 0.5656,
+      "recall": 0.1359
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.0,
+      "val_loss": 8.9671,
+      "map50": 0.0297,
+      "map50_95": 0.0086,
+      "precision": 0.5894,
+      "recall": 0.0846
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.0,
+      "val_loss": 0.0,
+      "map50": 0.0394,
+      "map50_95": 0.0096,
+      "precision": 0.6206,
+      "recall": 0.1333
+    }
+  ],
+  "final_metrics": {
+    "epoch": 6,
+    "train_loss": 0.0,
+    "val_loss": 0.0,
+    "map50": 0.0394,
+    "map50_95": 0.0096,
+    "precision": 0.6206,
+    "recall": 0.1333
+  },
+  "best_checkpoint": "models/best.pt"
+}

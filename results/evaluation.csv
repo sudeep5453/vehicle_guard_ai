@@ -1,0 +1,4 @@
+method,tp,fp,tn,fn,precision,recall,f1_score,accuracy,avg_fps,avg_latency_ms,false_alarm_reduction_pct
+Fixed 2D Euclidean,30,31,29,30,0.4918,0.5,0.4959,0.4917,4.35,229.72,0.0
+Adaptive Perspective,19,11,49,41,0.6333,0.3167,0.4222,0.5667,4.35,229.89,64.52
+3D Depth Verification,19,11,49,41,0.6333,0.3167,0.4222,0.5667,0.6,1676.88,64.52

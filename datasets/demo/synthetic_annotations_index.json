@@ -1,0 +1,302 @@
+[
+  {
+    "dataset_source": "SYNTHETIC_DEMO",
+    "clip_id": "demo_scene_0",
+    "frame_idx": 0,
+    "image_path": "datasets/demo/synthetic_frames/demo_0000.jpg",
+    "label_path": "datasets/demo/synthetic_frames/demo_0000.txt",
+    "object_count": 2,
+    "event_label": "Person near parked vehicle",
+    "annotation_origin": "synthetic_demo"
+  },
+  {
+    "dataset_source": "SYNTHETIC_DEMO",
+    "clip_id": "demo_scene_0",
+    "frame_idx": 1,
+    "image_path": "datasets/demo/synthetic_frames/demo_0001.jpg",
+    "label_path": "datasets/demo/synthetic_frames/demo_0001.txt",
+    "object_count": 2,
+    "event_label": "Walking past a vehicle",
+    "annotation_origin": "synthetic_demo"
+  },
+  {
+    "dataset_source": "SYNTHETIC_DEMO",
+    "clip_id": "demo_scene_0",
+    "frame_idx": 2,
+    "image_path": "datasets/demo/synthetic_frames/demo_0002.jpg",
+    "label_path": "datasets/demo/synthetic_frames/demo_0002.txt",
+    "object_count": 2,
+    "event_label": "Person near parked vehicle",
+    "annotation_origin": "synthetic_demo"
+  },
+  {
+    "dataset_source": "SYNTHETIC_DEMO",
+    "clip_id": "demo_scene_0",
+    "frame_idx": 3,
+    "image_path": "datasets/demo/synthetic_frames/demo_0003.jpg",
+    "label_path": "datasets/demo/synthetic_frames/demo_0003.txt",
+    "object_count": 2,
+    "event_label": "Walking past a vehicle",
+    "annotation_origin": "synthetic_demo"
+  },
+  {
+    "dataset_source": "SYNTHETIC_DEMO",
+    "clip_id": "demo_scene_0",
+    "frame_idx": 4,
+    "image_path": "datasets/demo/synthetic_frames/demo_0004.jpg",
+    "label_path": "datasets/demo/synthetic_frames/demo_0004.txt",
+    "object_count": 2,
+    "event_label": "Person near parked vehicle",
+    "annotation_origin": "synthetic_demo"
+  },
+  {
+    "dataset_source": "SYNTHETIC_DEMO",
+    "clip_id": "demo_scene_0",
+    "frame_idx": 5,
+    "image_path": "datasets/demo/synthetic_frames/demo_0005.jpg",
+    "label_path": "datasets/demo/synthetic_frames/demo_0005.txt",
+    "object_count": 2,
+    "event_label": "Walking past a vehicle",
+    "annotation_origin": "synthetic_demo"
+  },
+  {
+    "dataset_source": "SYNTHETIC_DEMO",
+    "clip_id": "demo_scene_0",
+    "frame_idx": 6,
+    "image_path": "datasets/demo/synthetic_frames/demo_0006.jpg",
+    "label_path": "datasets/demo/synthetic_frames/demo_0006.txt",
+    "object_count": 2,
+    "event_label": "Person near parked vehicle",
+    "annotation_origin": "synthetic_demo"
+  },
+  {
+    "dataset_source": "SYNTHETIC_DEMO",
+    "clip_id": "demo_scene_0",
+    "frame_idx": 7,
+    "image_path": "datasets/demo/synthetic_frames/demo_0007.jpg",
+    "label_path": "datasets/demo/synthetic_frames/demo_0007.txt",
+    "object_count": 2,
+    "event_label": "Walking past a vehicle",
+    "annotation_origin": "synthetic_demo"
+  },
+  {
+    "dataset_source": "SYNTHETIC_DEMO",
+    "clip_id": "demo_scene_0",
+    "frame_idx": 8,
+    "image_path": "datasets/demo/synthetic_frames/demo_0008.jpg",
+    "label_path": "datasets/demo/synthetic_frames/demo_0008.txt",
+    "object_count": 2,
+    "event_label": "Person near parked vehicle",
+    "annotation_origin": "synthetic_demo"
+  },
+  {
+    "dataset_source": "SYNTHETIC_DEMO",
+    "clip_id": "demo_scene_0",
+    "frame_idx": 9,
+    "image_path": "datasets/demo/synthetic_frames/demo_0009.jpg",
+    "label_path": "datasets/demo/synthetic_frames/demo_0009.txt",
+    "object_count": 2,
+    "event_label": "Walking past a vehicle",
+    "annotation_origin": "synthetic_demo"
+  },
+  {
+    "dataset_source": "SYNTHETIC_DEMO",
+    "clip_id": "demo_scene_1",
+    "frame_idx": 10,
+    "image_path": "datasets/demo/synthetic_frames/demo_0010.jpg",
+    "label_path": "datasets/demo/synthetic_frames/demo_0010.txt",
+    "object_count": 2,
+    "event_label": "Person near parked vehicle",
+    "annotation_origin": "synthetic_demo"
+  },
+  {
+    "dataset_source": "SYNTHETIC_DEMO",
+    "clip_id": "demo_scene_1",
+    "frame_idx": 11,
+    "image_path": "datasets/demo/synthetic_frames/demo_0011.jpg",
+    "label_path": "datasets/demo/synthetic_frames/demo_0011.txt",
+    "object_count": 2,
+    "event_label": "Walking past a vehicle",
+    "annotation_origin": "synthetic_demo"
+  },
+  {
+    "dataset_source": "SYNTHETIC_DEMO",
+    "clip_id": "demo_scene_1",
+    "frame_idx": 12,
+    "image_path": "datasets/demo/synthetic_frames/demo_0012.jpg",
+    "label_path": "datasets/demo/synthetic_frames/demo_0012.txt",
+    "object_count": 2,
+    "event_label": "Person near parked vehicle",
+    "annotation_origin": "synthetic_demo"
+  },
+  {
+    "dataset_source": "SYNTHETIC_DEMO",
+    "clip_id": "demo_scene_1",
+    "frame_idx": 13,
+    "image_path": "datasets/demo/synthetic_frames/demo_0013.jpg",
+    "label_path": "datasets/demo/synthetic_frames/demo_0013.txt",
+    "object_count": 2,
+    "event_label": "Walking past a vehicle",
+    "annotation_origin": "synthetic_demo"
+  },
+  {
+    "dataset_source": "SYNTHETIC_DEMO",
+    "clip_id": "demo_scene_1",
+    "frame_idx": 14,
+    "image_path": "datasets/demo/synthetic_frames/demo_0014.jpg",
+    "label_path": "datasets/demo/synthetic_frames/demo_0014.txt",
+    "object_count": 2,
+    "event_label": "Person near parked vehicle",
+    "annotation_origin": "synthetic_demo"
+  },
+  {
+    "dataset_source": "SYNTHETIC_DEMO",
+    "clip_id": "demo_scene_1",
+    "frame_idx": 15,
+    "image_path": "datasets/demo/synthetic_frames/demo_0015.jpg",
+    "label_path": "datasets/demo/synthetic_frames/demo_0015.txt",
+    "object_count": 2,
+    "event_label": "Walking past a vehicle",
+    "annotation_origin": "synthetic_demo"
+  },
+  {
+    "dataset_source": "SYNTHETIC_DEMO",
+    "clip_id": "demo_scene_1",
+    "frame_idx": 16,
+    "image_path": "datasets/demo/synthetic_frames/demo_0016.jpg",
+    "label_path": "datasets/demo/synthetic_frames/demo_0016.txt",
+    "object_count": 2,
+    "event_label": "Person near parked vehicle",
+    "annotation_origin": "synthetic_demo"
+  },
+  {
+    "dataset_source": "SYNTHETIC_DEMO",
+    "clip_id": "demo_scene_1",
+    "frame_idx": 17,
+    "image_path": "datasets/demo/synthetic_frames/demo_0017.jpg",
+    "label_path": "datasets/demo/synthetic_frames/demo_0017.txt",
+    "object_count": 2,
+    "event_label": "Walking past a vehicle",
+    "annotation_origin": "synthetic_demo"
+  },
+  {
+    "dataset_source": "SYNTHETIC_DEMO",
+    "clip_id": "demo_scene_1",
+    "frame_idx": 18,
+    "image_path": "datasets/demo/synthetic_frames/demo_0018.jpg",
+    "label_path": "datasets/demo/synthetic_frames/demo_0018.txt",
+    "object_count": 2,
+    "event_label": "Person near parked vehicle",
+    "annotation_origin": "synthetic_demo"
+  },
+  {
+    "dataset_source": "SYNTHETIC_DEMO",
+    "clip_id": "demo_scene_1",
+    "frame_idx": 19,
+    "image_path": "datasets/demo/synthetic_frames/demo_0019.jpg",
+    "label_path": "datasets/demo/synthetic_frames/demo_0019.txt",
+    "object_count": 2,
+    "event_label": "Walking past a vehicle",
+    "annotation_origin": "synthetic_demo"
+  },
+  {
+    "dataset_source": "SYNTHETIC_DEMO",
+    "clip_id": "demo_scene_2",
+    "frame_idx": 20,
+    "image_path": "datasets/demo/synthetic_frames/demo_0020.jpg",
+    "label_path": "datasets/demo/synthetic_frames/demo_0020.txt",
+    "object_count": 2,
+    "event_label": "Person near parked vehicle",
+    "annotation_origin": "synthetic_demo"
+  },
+  {
+    "dataset_source": "SYNTHETIC_DEMO",
+    "clip_id": "demo_scene_2",
+    "frame_idx": 21,
+    "image_path": "datasets/demo/synthetic_frames/demo_0021.jpg",
+    "label_path": "datasets/demo/synthetic_frames/demo_0021.txt",
+    "object_count": 2,
+    "event_label": "Walking past a vehicle",
+    "annotation_origin": "synthetic_demo"
+  },
+  {
+    "dataset_source": "SYNTHETIC_DEMO",
+    "clip_id": "demo_scene_2",
+    "frame_idx": 22,
+    "image_path": "datasets/demo/synthetic_frames/demo_0022.jpg",
+    "label_path": "datasets/demo/synthetic_frames/demo_0022.txt",
+    "object_count": 2,
+    "event_label": "Person near parked vehicle",
+    "annotation_origin": "synthetic_demo"
+  },
+  {
+    "dataset_source": "SYNTHETIC_DEMO",
+    "clip_id": "demo_scene_2",
+    "frame_idx": 23,
+    "image_path": "datasets/demo/synthetic_frames/demo_0023.jpg",
+    "label_path": "datasets/demo/synthetic_frames/demo_0023.txt",
+    "object_count": 2,
+    "event_label": "Walking past a vehicle",
+    "annotation_origin": "synthetic_demo"
+  },
+  {
+    "dataset_source": "SYNTHETIC_DEMO",
+    "clip_id": "demo_scene_2",
+    "frame_idx": 24,
+    "image_path": "datasets/demo/synthetic_frames/demo_0024.jpg",
+    "label_path": "datasets/demo/synthetic_frames/demo_0024.txt",
+    "object_count": 2,
+    "event_label": "Person near parked vehicle",
+    "annotation_origin": "synthetic_demo"
+  },
+  {
+    "dataset_source": "SYNTHETIC_DEMO",
+    "clip_id": "demo_scene_2",
+    "frame_idx": 25,
+    "image_path": "datasets/demo/synthetic_frames/demo_0025.jpg",
+    "label_path": "datasets/demo/synthetic_frames/demo_0025.txt",
+    "object_count": 2,
+    "event_label": "Walking past a vehicle",
+    "annotation_origin": "synthetic_demo"
+  },
+  {
+    "dataset_source": "SYNTHETIC_DEMO",
+    "clip_id": "demo_scene_2",
+    "frame_idx": 26,
+    "image_path": "datasets/demo/synthetic_frames/demo_0026.jpg",
+    "label_path": "datasets/demo/synthetic_frames/demo_0026.txt",
+    "object_count": 2,
+    "event_label": "Person near parked vehicle",
+    "annotation_origin": "synthetic_demo"
+  },
+  {
+    "dataset_source": "SYNTHETIC_DEMO",
+    "clip_id": "demo_scene_2",
+    "frame_idx": 27,
+    "image_path": "datasets/demo/synthetic_frames/demo_0027.jpg",
+    "label_path": "datasets/demo/synthetic_frames/demo_0027.txt",
+    "object_count": 2,
+    "event_label": "Walking past a vehicle",
+    "annotation_origin": "synthetic_demo"
+  },
+  {
+    "dataset_source": "SYNTHETIC_DEMO",
+    "clip_id": "demo_scene_2",
+    "frame_idx": 28,
+    "image_path": "datasets/demo/synthetic_frames/demo_0028.jpg",
+    "label_path": "datasets/demo/synthetic_frames/demo_0028.txt",
+    "object_count": 2,
+    "event_label": "Person near parked vehicle",
+    "annotation_origin": "synthetic_demo"
+  },
+  {
+    "dataset_source": "SYNTHETIC_DEMO",
+    "clip_id": "demo_scene_2",
+    "frame_idx": 29,
+    "image_path": "datasets/demo/synthetic_frames/demo_0029.jpg",
+    "label_path": "datasets/demo/synthetic_frames/demo_0029.txt",
+    "object_count": 2,
+    "event_label": "Walking past a vehicle",
+    "annotation_origin": "synthetic_demo"
+  }
+]

@@ -1,0 +1,90 @@
+project:
+  name: "VEHICLE GUARD AI"
+  title: "Real-Time Vehicle Theft and Vandalism Detection Using Computer Vision"
+  institution: "Vasireddy Venkatadri Institute of Technology (VVIT)"
+  department: "Department of Artificial Intelligence and Data Science"
+  batch: "A9"
+
+classes:
+  0: "person"
+  1: "car"
+  2: "motorcycle"
+  3: "truck"
+  4: "bus"
+  5: "bicycle"
+
+coco_to_custom_map:
+  0: 0   # person -> person
+  2: 1   # car -> car
+  3: 2   # motorcycle -> motorcycle
+  7: 3   # truck -> truck
+  5: 4   # bus -> bus
+  1: 5   # bicycle -> bicycle
+
+vehicle_classes: [1, 2, 3, 4, 5]
+person_class: 0
+
+detection:
+  device: "auto"
+  primary_model: "models/yolo11n.pt"
+  accuracy_model: "models/yolo11s.pt"
+  custom_model: "models/best.pt"
+  use_custom_if_available: false
+  confidence_threshold: 0.40
+  iou_threshold: 0.50
+  imgsz: 640
+
+tracking:
+  track_high_thresh: 0.45
+  track_low_thresh: 0.15
+  new_track_thresh: 0.40
+  match_thresh: 0.70
+  max_time_lost_sec: 2.5
+  appearance_weight: 0.25
+  parked_window_sec: 5.0
+  parked_max_displacement_ratio: 0.15
+
+behavior:
+  pose_enabled: true
+  pose_model: "models/yolo11n-pose.pt"
+  pose_min_confidence: 0.35
+  parking_confirmation_sec: 5.0
+  person_separation_sec: 2.0
+  other_vehicle_proximity_sec: 3.0
+  continuous_interaction_sec: 5.0
+  repeated_interaction_window_sec: 15.0
+
+spatial:
+  mode: "adaptive_perspective"  # fixed_2d | adaptive_perspective | depth_verification | comparison
+  fixed_distance_px: 120.0
+  adaptive_distance_ratio: 0.95
+  perspective_min_scale: 0.35
+  perspective_max_scale: 2.50
+  depth_model_id: "Intel/dpt-large"
+  depth_interval_frames: 5
+  depth_diff_threshold: 0.18
+  depth_roi_shrink: 0.20
+
+activity:
+  proximity_warning_sec: 3.0
+  loitering_warning_sec: 10.0
+  extended_interaction_sec: 20.0
+  alert_cooldown_sec: 30.0
+  repeated_approach_window_sec: 45.0
+  repeated_approach_count: 3
+  departure_reset_sec: 2.0
+
+alerts:
+  audio_enabled: true
+  save_snapshots: true
+  save_clips: true
+  clip_duration_sec: 20.0
+  retention_days: 30
+
+training:
+  epochs: 50
+  imgsz: 640
+  batch: "auto"
+  optimizer: "AdamW"
+  patience: 10
+  seed: 42

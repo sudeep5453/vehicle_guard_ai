@@ -1,0 +1,374 @@
+{
+  "official_sources": {
+    "VIRAT": {
+      "homepage": "https://viratdata.org/",
+      "repository": "https://data.kitware.com/#collection/56f56db28d777f753209ba9f",
+      "license": "VIRAT Video Dataset Protection Agreement"
+    },
+    "MEVA": {
+      "homepage": "https://mevadata.org/",
+      "aws_registry": "https://registry.opendata.aws/mevadata/",
+      "s3_bucket": "s3://mevadata-public-01/drops-123-r13",
+      "annotations_repo": "https://gitlab.kitware.com/meva/meva-data-repo",
+      "license": "CC-BY-4.0"
+    }
+  },
+  "clips": [
+    {
+      "dataset": "VIRAT",
+      "clip_id": "VIRAT_S_010208_07_000768_000791",
+      "scene_id": "VIRAT_S_0102",
+      "video_path": "datasets/raw/VIRAT/VIRAT_S_010208_07_000768_000791.mp4",
+      "objects_path": "datasets/raw/VIRAT/VIRAT_S_010208_07_000768_000791.viratdata.objects.txt",
+      "source_url": "https://data.kitware.com/api/v1/item/56f588218d777f753209ccde/download",
+      "license": "VIRAT Video Dataset Protection Agreement (Public Research Release 2.0)"
+    },
+    {
+      "dataset": "VIRAT",
+      "clip_id": "VIRAT_S_010003_07_000608_000636",
+      "scene_id": "VIRAT_S_0100",
+      "video_path": "datasets/raw/VIRAT/VIRAT_S_010003_07_000608_000636.mp4",
+      "objects_path": "datasets/raw/VIRAT/VIRAT_S_010003_07_000608_000636.viratdata.objects.txt",
+      "source_url": "https://data.kitware.com/api/v1/item/56f5879c8d777f753209cb34/download",
+      "license": "VIRAT Video Dataset Protection Agreement (Public Research Release 2.0)"
+    },
+    {
+      "dataset": "VIRAT",
+      "clip_id": "VIRAT_S_010005_05_000397_000430",
+      "scene_id": "VIRAT_S_0100",
+      "video_path": "datasets/raw/VIRAT/VIRAT_S_010005_05_000397_000430.mp4",
+      "objects_path": "datasets/raw/VIRAT/VIRAT_S_010005_05_000397_000430.viratdata.objects.txt",
+      "source_url": "https://data.kitware.com/api/v1/item/56f587aa8d777f753209cb70/download",
+      "license": "VIRAT Video Dataset Protection Agreement (Public Research Release 2.0)"
+    },
+    {
+      "dataset": "MEVA",
+      "clip_id": "2018-03-05.13-10-00.13-15-00.admin.G326",
+      "camera_id": "G326",
+      "video_path": "datasets/raw/MEVA/2018-03-05.13-10-00.13-15-00.admin.G326.avi",
+      "geom_path": "datasets/raw/MEVA/2018-03-05.13-10-00.13-15-00.admin.G326.geom.yml",
+      "source_url": "https://mevadata-public-01.s3.us-east-1.amazonaws.com/drops-123-r13/2018-03-05/13/2018-03-05.13-10-00.13-15-00.admin.G326.r13.avi",
+      "annotation_source": "https://gitlab.kitware.com/meva/meva-data-repo/-/raw/master/annotation/DIVA-phase-2/MEVA/kitware-meva-training/2018-03-05/13/2018-03-05.13-10-00.13-15-00.admin.G326.geom.yml",
+      "license": "CC-BY-4.0 (MEVA Public Dataset via AWS Open Data & Kitware)"
+    },
+    {
+      "dataset": "MEVA",
+      "clip_id": "2018-03-05.13-10-00.13-15-00.admin.G329",
+      "camera_id": "G329",
+      "video_path": "datasets/raw/MEVA/2018-03-05.13-10-00.13-15-00.admin.G329.avi",
+      "geom_path": "datasets/raw/MEVA/2018-03-05.13-10-00.13-15-00.admin.G329.geom.yml",
+      "source_url": "https://mevadata-public-01.s3.us-east-1.amazonaws.com/drops-123-r13/2018-03-05/13/2018-03-05.13-10-00.13-15-00.admin.G329.r13.avi",
+      "annotation_source": "https://gitlab.kitware.com/meva/meva-data-repo/-/raw/master/annotation/DIVA-phase-2/MEVA/kitware-meva-training/2018-03-05/13/2018-03-05.13-10-00.13-15-00.admin.G329.geom.yml",
+      "license": "CC-BY-4.0 (MEVA Public Dataset via AWS Open Data & Kitware)"
+    },
+    {
+      "dataset": "MEVA",
+      "clip_id": "2018-03-05.13-10-00.13-15-00.bus.G340",
+      "camera_id": "G340",
+      "video_path": "datasets/raw/MEVA/2018-03-05.13-10-00.13-15-00.bus.G340.avi",
+      "geom_path": "datasets/raw/MEVA/2018-03-05.13-10-00.13-15-00.bus.G340.geom.yml",
+      "source_url": "https://mevadata-public-01.s3.us-east-1.amazonaws.com/drops-123-r13/2018-03-05/13/2018-03-05.13-10-00.13-15-00.bus.G340.r13.avi",
+      "annotation_source": "https://gitlab.kitware.com/meva/meva-data-repo/-/raw/master/annotation/DIVA-phase-2/MEVA/kitware-meva-training/2018-03-05/13/2018-03-05.13-10-00.13-15-00.bus.G340.geom.yml",
+      "license": "CC-BY-4.0 (MEVA Public Dataset via AWS Open Data & Kitware)"
+    },
+    {
+      "dataset": "MEVA",
+      "clip_id": "2018-03-05.13-10-00.13-15-00.bus.G505",
+      "camera_id": "G505",
+      "video_path": "datasets/raw/MEVA/2018-03-05.13-10-00.13-15-00.bus.G505.avi",
+      "geom_path": "datasets/raw/MEVA/2018-03-05.13-10-00.13-15-00.bus.G505.geom.yml",
+      "source_url": "https://mevadata-public-01.s3.us-east-1.amazonaws.com/drops-123-r13/2018-03-05/13/2018-03-05.13-10-00.13-15-00.bus.G505.r13.avi",
+      "annotation_source": "https://gitlab.kitware.com/meva/meva-data-repo/-/raw/master/annotation/DIVA-phase-2/MEVA/kitware-meva-training/2018-03-05/13/2018-03-05.13-10-00.13-15-00.bus.G505.geom.yml",
+      "license": "CC-BY-4.0 (MEVA Public Dataset via AWS Open Data & Kitware)"
+    },
+    {
+      "dataset": "MEVA",
+      "clip_id": "2018-03-05.13-10-00.13-15-00.bus.G506",
+      "camera_id": "G506",
+      "video_path": "datasets/raw/MEVA/2018-03-05.13-10-00.13-15-00.bus.G506.avi",
+      "geom_path": "datasets/raw/MEVA/2018-03-05.13-10-00.13-15-00.bus.G506.geom.yml",
+      "source_url": "https://mevadata-public-01.s3.us-east-1.amazonaws.com/drops-123-r13/2018-03-05/13/2018-03-05.13-10-00.13-15-00.bus.G506.r13.avi",
+      "annotation_source": "https://gitlab.kitware.com/meva/meva-data-repo/-/raw/master/annotation/DIVA-phase-2/MEVA/kitware-meva-training/2018-03-05/13/2018-03-05.13-10-00.13-15-00.bus.G506.geom.yml",
+      "license": "CC-BY-4.0 (MEVA Public Dataset via AWS Open Data & Kitware)"
+    },
+    {
+      "dataset": "MEVA",
+      "clip_id": "2018-03-05.13-10-00.13-15-00.hospital.G341",
+      "camera_id": "G341",
+      "video_path": "datasets/raw/MEVA/2018-03-05.13-10-00.13-15-00.hospital.G341.avi",
+      "geom_path": "datasets/raw/MEVA/2018-03-05.13-10-00.13-15-00.hospital.G341.geom.yml",
+      "source_url": "https://mevadata-public-01.s3.us-east-1.amazonaws.com/drops-123-r13/2018-03-05/13/2018-03-05.13-10-00.13-15-00.hospital.G341.r13.avi",
+      "annotation_source": "https://gitlab.kitware.com/meva/meva-data-repo/-/raw/master/annotation/DIVA-phase-2/MEVA/kitware-meva-training/2018-03-05/13/2018-03-05.13-10-00.13-15-00.hospital.G341.geom.yml",
+      "license": "CC-BY-4.0 (MEVA Public Dataset via AWS Open Data & Kitware)"
+    },
+    {
+      "dataset": "MEVA",
+      "clip_id": "2018-03-05.13-10-00.13-15-00.hospital.G436",
+      "camera_id": "G436",
+      "video_path": "datasets/raw/MEVA/2018-03-05.13-10-00.13-15-00.hospital.G436.avi",
+      "geom_path": "datasets/raw/MEVA/2018-03-05.13-10-00.13-15-00.hospital.G436.geom.yml",
+      "source_url": "https://mevadata-public-01.s3.us-east-1.amazonaws.com/drops-123-r13/2018-03-05/13/2018-03-05.13-10-00.13-15-00.hospital.G436.r13.avi",
+      "annotation_source": "https://gitlab.kitware.com/meva/meva-data-repo/-/raw/master/annotation/DIVA-phase-2/MEVA/kitware-meva-training/2018-03-05/13/2018-03-05.13-10-00.13-15-00.hospital.G436.geom.yml",
+      "license": "CC-BY-4.0 (MEVA Public Dataset via AWS Open Data & Kitware)"
+    },
+    {
+      "dataset": "MEVA",
+      "clip_id": "2018-03-05.13-10-00.13-15-00.school.G300",
+      "camera_id": "G300",
+      "video_path": "datasets/raw/MEVA/2018-03-05.13-10-00.13-15-00.school.G300.avi",
+      "geom_path": "datasets/raw/MEVA/2018-03-05.13-10-00.13-15-00.school.G300.geom.yml",
+      "source_url": "https://mevadata-public-01.s3.us-east-1.amazonaws.com/drops-123-r13/2018-03-05/13/2018-03-05.13-10-00.13-15-00.school.G300.r13.avi",
+      "annotation_source": "https://gitlab.kitware.com/meva/meva-data-repo/-/raw/master/annotation/DIVA-phase-2/MEVA/kitware-meva-training/2018-03-05/13/2018-03-05.13-10-00.13-15-00.school.G300.geom.yml",
+      "license": "CC-BY-4.0 (MEVA Public Dataset via AWS Open Data & Kitware)"
+    },
+    {
+      "dataset": "MEVA",
+      "clip_id": "2018-03-07.16-50-00.16-55-00.bus.G331",
+      "camera_id": "G331",
+      "video_path": "datasets/raw/MEVA/2018-03-07.16-50-00.16-55-00.bus.G331.avi",
+      "geom_path": "datasets/raw/MEVA/2018-03-07.16-50-00.16-55-00.bus.G331.geom.yml",
+      "source_url": "https://mevadata-public-01.s3.us-east-1.amazonaws.com/drops-123-r13/2018-03-07/16/2018-03-07.16-50-00.16-55-00.bus.G331.r13.avi",
+      "annotation_source": "https://mevadata-public-01.s3.us-east-1.amazonaws.com/examples/annotations/2018-03-07/16/2018-03-07.16-50-00.16-55-00.bus.G331.geom.yml",
+      "license": "CC-BY-4.0 (MEVA Public Dataset via AWS Open Data & Kitware)"
+    },
+    {
+      "dataset": "MEVA",
+      "clip_id": "2018-03-13.17-25-03.17-30-03.school.G336",
+      "camera_id": "G336",
+      "video_path": "datasets/raw/MEVA/2018-03-13.17-25-03.17-30-03.school.G336.avi",
+      "geom_path": "datasets/raw/MEVA/2018-03-13.17-25-03.17-30-03.school.G336.geom.yml",
+      "source_url": "https://mevadata-public-01.s3.us-east-1.amazonaws.com/drops-123-r13/2018-03-13/17/2018-03-13.17-25-03.17-30-03.school.G336.r13.avi",
+      "annotation_source": "https://mevadata-public-01.s3.us-east-1.amazonaws.com/examples/annotations/2018-03-13/17/2018-03-13.17-25-03.17-30-03.school.G336.geom.yml",
+      "license": "CC-BY-4.0 (MEVA Public Dataset via AWS Open Data & Kitware)"
+    },
+    {
+      "dataset": "MEVA",
+      "clip_id": "2018-03-15.14-55-00.15-00-00.school.G421",
+      "camera_id": "G421",
+      "video_path": "datasets/raw/MEVA/2018-03-15.14-55-00.15-00-00.school.G421.avi",
+      "geom_path": "datasets/raw/MEVA/2018-03-15.14-55-00.15-00-00.school.G421.geom.yml",
+      "source_url": "https://mevadata-public-01.s3.us-east-1.amazonaws.com/drops-123-r13/2018-03-15/15/2018-03-15.14-55-00.15-00-00.school.G421.r13.avi",
+      "annotation_source": "https://mevadata-public-01.s3.us-east-1.amazonaws.com/examples/annotations/2018-03-15/15/2018-03-15.14-55-00.15-00-00.school.G421.geom.yml",
+      "license": "CC-BY-4.0 (MEVA Public Dataset via AWS Open Data & Kitware)"
+    },
+    {
+      "dataset": "MEVA",
+      "clip_id": "2018-03-11.16-20-04.16-25-04.school.G300",
+      "camera_id": "G300",
+      "video_path": "datasets/raw/MEVA/2018-03-11.16-20-04.16-25-04.school.G300.avi",
+      "geom_path": "datasets/raw/MEVA/2018-03-11.16-20-04.16-25-04.school.G300.geom.yml",
+      "source_url": "https://mevadata-public-01.s3.us-east-1.amazonaws.com/drops-123-r13/2018-03-11/16/2018-03-11.16-20-04.16-25-04.school.G300.r13.avi",
+      "annotation_source": "https://mevadata-public-01.s3.us-east-1.amazonaws.com/examples/annotations/2018-03-11/16/2018-03-11.16-20-04.16-25-04.school.G300.geom.yml",
+      "license": "CC-BY-4.0 (MEVA Public Dataset via AWS Open Data & Kitware)"
+    },
+    {
+      "dataset": "MEVA",
+      "clip_id": "2018-03-15.14-55-07.15-00-07.hospital.G436",
+      "camera_id": "G436",
+      "video_path": "datasets/raw/MEVA/2018-03-15.14-55-07.15-00-07.hospital.G436.avi",
+      "geom_path": "datasets/raw/MEVA/2018-03-15.14-55-07.15-00-07.hospital.G436.geom.yml",
+      "source_url": "https://mevadata-public-01.s3.us-east-1.amazonaws.com/drops-123-r13/2018-03-15/15/2018-03-15.14-55-07.15-00-07.hospital.G436.r13.avi",
+      "annotation_source": "https://mevadata-public-01.s3.us-east-1.amazonaws.com/examples/annotations/2018-03-15/15/2018-03-15.14-55-07.15-00-07.hospital.G436.geom.yml",
+      "license": "CC-BY-4.0 (MEVA Public Dataset via AWS Open Data & Kitware)"
+    },
+    {
+      "dataset": "MEVA",
+      "clip_id": "2018-03-12.11-10-01.11-15-01.school.G423",
+      "camera_id": "G423",
+      "video_path": "datasets/raw/MEVA/2018-03-12.11-10-01.11-15-01.school.G423.avi",
+      "geom_path": "datasets/raw/MEVA/2018-03-12.11-10-01.11-15-01.school.G423.geom.yml",
+      "source_url": "https://mevadata-public-01.s3.us-east-1.amazonaws.com/drops-123-r13/2018-03-12/11/2018-03-12.11-10-01.11-15-01.school.G423.r13.avi",
+      "annotation_source": "https://mevadata-public-01.s3.us-east-1.amazonaws.com/examples/annotations/2018-03-12/11/2018-03-12.11-10-01.11-15-01.school.G423.geom.yml",
+      "license": "CC-BY-4.0 (MEVA Public Dataset via AWS Open Data & Kitware)"
+    },
+    {
+      "dataset": "VIRAT",
+      "clip_id": "VIRAT_S_010005_06_000475_000499",
+      "scene_id": "VIRAT_S_0100",
+      "video_path": "datasets/raw/VIRAT/VIRAT_S_010005_06_000475_000499.mp4",
+      "objects_path": "datasets/raw/VIRAT/VIRAT_S_010005_06_000475_000499.viratdata.objects.txt",
+      "source_url": "https://data.kitware.com/api/v1/item/56f587aa8d777f753209cb73/download",
+      "license": "VIRAT Video Dataset Protection Agreement (Public Research Release 2.0)"
+    },
+    {
+      "dataset": "VIRAT",
+      "clip_id": "VIRAT_S_010003_10_000901_000934",
+      "scene_id": "VIRAT_S_0100",
+      "video_path": "datasets/raw/VIRAT/VIRAT_S_010003_10_000901_000934.mp4",
+      "objects_path": "datasets/raw/VIRAT/VIRAT_S_010003_10_000901_000934.viratdata.objects.txt",
+      "source_url": "https://data.kitware.com/api/v1/item/56f5879e8d777f753209cb3d/download",
+      "license": "VIRAT Video Dataset Protection Agreement (Public Research Release 2.0)"
+    },
+    {
+      "dataset": "VIRAT",
+      "clip_id": "VIRAT_S_010003_11_000956_000982",
+      "scene_id": "VIRAT_S_0100",
+      "video_path": "datasets/raw/VIRAT/VIRAT_S_010003_11_000956_000982.mp4",
+      "objects_path": "datasets/raw/VIRAT/VIRAT_S_010003_11_000956_000982.viratdata.objects.txt",
+      "source_url": "https://data.kitware.com/api/v1/item/56f5879e8d777f753209cb40/download",
+      "license": "VIRAT Video Dataset Protection Agreement (Public Research Release 2.0)"
+    },
+    {
+      "dataset": "VIRAT",
+      "clip_id": "VIRAT_S_010202_00_000001_000033",
+      "scene_id": "VIRAT_S_0102",
+      "video_path": "datasets/raw/VIRAT/VIRAT_S_010202_00_000001_000033.mp4",
+      "objects_path": "datasets/raw/VIRAT/VIRAT_S_010202_00_000001_000033.viratdata.objects.txt",
+      "source_url": "https://data.kitware.com/api/v1/item/56f587f58d777f753209cc45/download",
+      "license": "VIRAT Video Dataset Protection Agreement (Public Research Release 2.0)"
+    },
+    {
+      "dataset": "VIRAT",
+      "clip_id": "VIRAT_S_010003_01_000111_000137",
+      "scene_id": "VIRAT_S_0100",
+      "video_path": "datasets/raw/VIRAT/VIRAT_S_010003_01_000111_000137.mp4",
+      "objects_path": "datasets/raw/VIRAT/VIRAT_S_010003_01_000111_000137.viratdata.objects.txt",
+      "source_url": "https://data.kitware.com/api/v1/item/56f5879a8d777f753209cb25/download",
+      "license": "VIRAT Video Dataset Protection Agreement (Public Research Release 2.0)"
+    },
+    {
+      "dataset": "VIRAT",
+      "clip_id": "VIRAT_S_010200_08_000838_000867",
+      "scene_id": "VIRAT_S_0102",
+      "video_path": "datasets/raw/VIRAT/VIRAT_S_010200_08_000838_000867.mp4",
+      "objects_path": "datasets/raw/VIRAT/VIRAT_S_010200_08_000838_000867.viratdata.objects.txt",
+      "source_url": "https://data.kitware.com/api/v1/item/56f587ed8d777f753209cc1e/download",
+      "license": "VIRAT Video Dataset Protection Agreement (Public Research Release 2.0)"
+    },
+    {
+      "dataset": "VIRAT",
+      "clip_id": "VIRAT_S_010004_01_000163_000188",
+      "scene_id": "VIRAT_S_0100",
+      "video_path": "datasets/raw/VIRAT/VIRAT_S_010004_01_000163_000188.mp4",
+      "objects_path": "datasets/raw/VIRAT/VIRAT_S_010004_01_000163_000188.viratdata.objects.txt",
+      "source_url": "https://data.kitware.com/api/v1/item/56f587a08d777f753209cb4f/download",
+      "license": "VIRAT Video Dataset Protection Agreement (Public Research Release 2.0)"
+    },
+    {
+      "dataset": "VIRAT",
+      "clip_id": "VIRAT_S_010200_10_000923_000959",
+      "scene_id": "VIRAT_S_0102",
+      "video_path": "datasets/raw/VIRAT/VIRAT_S_010200_10_000923_000959.mp4",
+      "objects_path": "datasets/raw/VIRAT/VIRAT_S_010200_10_000923_000959.viratdata.objects.txt",
+      "source_url": "https://data.kitware.com/api/v1/item/56f587ee8d777f753209cc24/download",
+      "license": "VIRAT Video Dataset Protection Agreement (Public Research Release 2.0)"
+    },
+    {
+      "dataset": "VIRAT",
+      "clip_id": "VIRAT_S_010208_03_000201_000232",
+      "scene_id": "VIRAT_S_0102",
+      "video_path": "datasets/raw/VIRAT/VIRAT_S_010208_03_000201_000232.mp4",
+      "objects_path": "datasets/raw/VIRAT/VIRAT_S_010208_03_000201_000232.viratdata.objects.txt",
+      "source_url": "https://data.kitware.com/api/v1/item/56f5881f8d777f753209ccd5/download",
+      "license": "VIRAT Video Dataset Protection Agreement (Public Research Release 2.0)"
+    },
+    {
+      "dataset": "VIRAT",
+      "clip_id": "VIRAT_S_010005_04_000299_000323",
+      "scene_id": "VIRAT_S_0100",
+      "video_path": "datasets/raw/VIRAT/VIRAT_S_010005_04_000299_000323.mp4",
+      "objects_path": "datasets/raw/VIRAT/VIRAT_S_010005_04_000299_000323.viratdata.objects.txt",
+      "source_url": "https://data.kitware.com/api/v1/item/56f587a98d777f753209cb6d/download",
+      "license": "VIRAT Video Dataset Protection Agreement (Public Research Release 2.0)"
+    },
+    {
+      "dataset": "VIRAT",
+      "clip_id": "VIRAT_S_010208_08_000807_000831",
+      "scene_id": "VIRAT_S_0102",
+      "video_path": "datasets/raw/VIRAT/VIRAT_S_010208_08_000807_000831.mp4",
+      "objects_path": "datasets/raw/VIRAT/VIRAT_S_010208_08_000807_000831.viratdata.objects.txt",
+      "source_url": "https://data.kitware.com/api/v1/item/56f588228d777f753209cce1/download",
+      "license": "VIRAT Video Dataset Protection Agreement (Public Research Release 2.0)"
+    },
+    {
+      "dataset": "VIRAT",
+      "clip_id": "VIRAT_S_010111_09_000981_001014",
+      "scene_id": "VIRAT_S_0101",
+      "video_path": "datasets/raw/VIRAT/VIRAT_S_010111_09_000981_001014.mp4",
+      "objects_path": "datasets/raw/VIRAT/VIRAT_S_010111_09_000981_001014.viratdata.objects.txt",
+      "source_url": "https://data.kitware.com/api/v1/item/56f587d38d777f753209cbd3/download",
+      "license": "VIRAT Video Dataset Protection Agreement (Public Research Release 2.0)"
+    },
+    {
+      "dataset": "VIRAT",
+      "clip_id": "VIRAT_S_010201_09_000770_000801",
+      "scene_id": "VIRAT_S_0102",
+      "video_path": "datasets/raw/VIRAT/VIRAT_S_010201_09_000770_000801.mp4",
+      "objects_path": "datasets/raw/VIRAT/VIRAT_S_010201_09_000770_000801.viratdata.objects.txt",
+      "source_url": "https://data.kitware.com/api/v1/item/56f587f48d777f753209cc42/download",
+      "license": "VIRAT Video Dataset Protection Agreement (Public Research Release 2.0)"
+    },
+    {
+      "dataset": "VIRAT",
+      "clip_id": "VIRAT_S_010201_02_000167_000197",
+      "scene_id": "VIRAT_S_0102",
+      "video_path": "datasets/raw/VIRAT/VIRAT_S_010201_02_000167_000197.mp4",
+      "objects_path": "datasets/raw/VIRAT/VIRAT_S_010201_02_000167_000197.viratdata.objects.txt",
+      "source_url": "https://data.kitware.com/api/v1/item/56f587f08d777f753209cc2d/download",
+      "license": "VIRAT Video Dataset Protection Agreement (Public Research Release 2.0)"
+    },
+    {
+      "dataset": "VIRAT",
+      "clip_id": "VIRAT_S_010110_03_000712_000739",
+      "scene_id": "VIRAT_S_0101",
+      "video_path": "datasets/raw/VIRAT/VIRAT_S_010110_03_000712_000739.mp4",
+      "objects_path": "datasets/raw/VIRAT/VIRAT_S_010110_03_000712_000739.viratdata.objects.txt",
+      "source_url": "https://data.kitware.com/api/v1/item/56f587ca8d777f753209cbb2/download",
+      "license": "VIRAT Video Dataset Protection Agreement (Public Research Release 2.0)"
+    },
+    {
+      "dataset": "VIRAT",
+      "clip_id": "VIRAT_S_010113_05_000776_000805",
+      "scene_id": "VIRAT_S_0101",
+      "video_path": "datasets/raw/VIRAT/VIRAT_S_010113_05_000776_000805.mp4",
+      "objects_path": "datasets/raw/VIRAT/VIRAT_S_010113_05_000776_000805.viratdata.objects.txt",
+      "source_url": "https://data.kitware.com/api/v1/item/56f587da8d777f753209cbe5/download",
+      "license": "VIRAT Video Dataset Protection Agreement (Public Research Release 2.0)"
+    },
+    {
+      "dataset": "VIRAT",
+      "clip_id": "VIRAT_S_010107_02_000282_000312",
+      "scene_id": "VIRAT_S_0101",
+      "video_path": "datasets/raw/VIRAT/VIRAT_S_010107_02_000282_000312.mp4",
+      "objects_path": "datasets/raw/VIRAT/VIRAT_S_010107_02_000282_000312.viratdata.objects.txt",
+      "source_url": "https://data.kitware.com/api/v1/item/56f587b88d777f753209cb94/download",
+      "license": "VIRAT Video Dataset Protection Agreement (Public Research Release 2.0)"
+    },
+    {
+      "dataset": "VIRAT",
+      "clip_id": "VIRAT_S_010110_00_000000_000021",
+      "scene_id": "VIRAT_S_0101",
+      "video_path": "datasets/raw/VIRAT/VIRAT_S_010110_00_000000_000021.mp4",
+      "objects_path": "datasets/raw/VIRAT/VIRAT_S_010110_00_000000_000021.viratdata.objects.txt",
+      "source_url": "https://data.kitware.com/api/v1/item/56f587c88d777f753209cbac/download",
+      "license": "VIRAT Video Dataset Protection Agreement (Public Research Release 2.0)"
+    },
+    {
+      "dataset": "VIRAT",
+      "clip_id": "VIRAT_S_010115_02_000485_000516",
+      "scene_id": "VIRAT_S_0101",
+      "video_path": "datasets/raw/VIRAT/VIRAT_S_010115_02_000485_000516.mp4",
+      "objects_path": "datasets/raw/VIRAT/VIRAT_S_010115_02_000485_000516.viratdata.objects.txt",
+      "source_url": "https://data.kitware.com/api/v1/item/56f587e28d777f753209cbfa/download",
+      "license": "VIRAT Video Dataset Protection Agreement (Public Research Release 2.0)"
+    },
+    {
+      "dataset": "VIRAT",
+      "clip_id": "VIRAT_S_010106_01_000493_000526",
+      "scene_id": "VIRAT_S_0101",
+      "video_path": "datasets/raw/VIRAT/VIRAT_S_010106_01_000493_000526.mp4",
+      "objects_path": "datasets/raw/VIRAT/VIRAT_S_010106_01_000493_000526.viratdata.objects.txt",
+      "source_url": "https://data.kitware.com/api/v1/item/56f587af8d777f753209cb7f/download",
+      "license": "VIRAT Video Dataset Protection Agreement (Public Research Release 2.0)"
+    },
+    {
+      "dataset": "VIRAT",
+      "clip_id": "VIRAT_S_010111_08_000920_000954",
+      "scene_id": "VIRAT_S_0101",
+      "video_path": "datasets/raw/VIRAT/VIRAT_S_010111_08_000920_000954.mp4",
+      "objects_path": "datasets/raw/VIRAT/VIRAT_S_010111_08_000920_000954.viratdata.objects.txt",
+      "source_url": "https://data.kitware.com/api/v1/item/56f587d38d777f753209cbd0/download",
+      "license": "VIRAT Video Dataset Protection Agreement (Public Research Release 2.0)"
+    }
+  ]
+}

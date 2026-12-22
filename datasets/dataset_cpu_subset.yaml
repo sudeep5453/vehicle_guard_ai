@@ -1,0 +1,12 @@
+path: C:/Users/Dell/OneDrive/Desktop/projects/VehicleGuardAi/datasets/cpu_subset
+train: images/train
+val: images/val
+test: C:/Users/Dell/OneDrive/Desktop/projects/VehicleGuardAi/datasets/processed/images/test
+nc: 6
+names:
+  0: person
+  1: car
+  2: motorcycle
+  3: truck
+  4: bus
+  5: bicycle

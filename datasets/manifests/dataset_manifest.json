@@ -1,0 +1,54 @@
+{
+  "generated_at": "2026-12-15T15:08:28.524420+00:00",
+  "seed": 42,
+  "total_frames": 27000,
+  "splits": {
+    "train": 15839,
+    "val": 7499,
+    "test": 3662
+  },
+  "sources": {
+    "MEVA": 18033,
+    "VIRAT": 8967
+  },
+  "origin_counts": {
+    "dataset_original": 27000
+  },
+  "class_instances": {
+    "person": 61202,
+    "car": 138251,
+    "bicycle": 2019
+  },
+  "event_counts": {
+    "Normal activity": 26224,
+    "Vehicle interaction": 776
+  },
+  "scene_splits": {
+    "MEVA_G421": "train",
+    "MEVA_G331": "val",
+    "MEVA_G341": "test",
+    "MEVA_G300": "train",
+    "MEVA_G436": "train",
+    "MEVA_G336": "train",
+    "MEVA_G340": "val",
+    "MEVA_G423": "train",
+    "VIRAT_0002": "test",
+    "VIRAT_0100": "val",
+    "VIRAT_0101": "test",
+    "VIRAT_0102": "train"
+  },
+  "official_sources": {
+    "VIRAT": {
+      "homepage": "https://viratdata.org/",
+      "repository": "https://data.kitware.com/#collection/56f56db28d777f753209ba9f",
+      "license": "VIRAT Video Dataset Protection Agreement"
+    },
+    "MEVA": {
+      "homepage": "https://mevadata.org/",
+      "aws_registry": "https://registry.opendata.aws/mevadata/",
+      "s3_bucket": "s3://mevadata-public-01/drops-123-r13",
+      "annotations_repo": "https://gitlab.kitware.com/meva/meva-data-repo",
+      "license": "CC-BY-4.0"
+    }
+  }
+}

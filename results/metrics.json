@@ -1,0 +1,85 @@
+{
+  "metadata": {
+    "generated_at": "2026-12-15T15:25:37.039556+00:00",
+    "evaluated_samples": 120,
+    "seed": 42,
+    "yolo_model": "yolo11s.pt",
+    "dpt_model": "Intel/dpt-large",
+    "device": "cpu",
+    "device_name": "CPU",
+    "os": "Windows-10-10.0.26300-SP0",
+    "ram_total_gb": 15.28,
+    "thresholds": {
+      "confidence": 0.25,
+      "fixed_distance_px": 120.0,
+      "adaptive_distance_ratio": 0.95,
+      "depth_diff_threshold": 0.18
+    }
+  },
+  "object_detection": {
+    "available": true,
+    "evaluated_images": 120,
+    "total_gt_boxes": 4680,
+    "map50": 0.1128,
+    "precision": 0.6586,
+    "recall": 0.3895,
+    "ap50_per_class": {
+      "person": 0.0632,
+      "car": 0.2753,
+      "bicycle": 0.0
+    },
+    "note": "Exact IoU>=0.50 AP computed on held-out test split with unified 6-class mapping."
+  },
+  "spatial_strategies": {
+    "fixed_2d": {
+      "method": "fixed_2d",
+      "label": "Fixed 2D Euclidean",
+      "tp": 30,
+      "fp": 31,
+      "tn": 29,
+      "fn": 30,
+      "precision": 0.4918,
+      "recall": 0.5,
+      "f1_score": 0.4959,
+      "accuracy": 0.4917,
+      "avg_latency_ms": 229.72,
+      "avg_fps": 4.35,
+      "false_alarms_per_hour": 4650.0
+    },
+    "adaptive_perspective": {
+      "method": "adaptive_perspective",
+      "label": "Adaptive Perspective",
+      "tp": 19,
+      "fp": 11,
+      "tn": 49,
+      "fn": 41,
+      "precision": 0.6333,
+      "recall": 0.3167,
+      "f1_score": 0.4222,
+      "accuracy": 0.5667,
+      "avg_latency_ms": 229.89,
+      "avg_fps": 4.35,
+      "false_alarms_per_hour": 1650.0,
+      "false_alarm_reduction_pct": 64.52
+    },
+    "depth_verification": {
+      "method": "depth_verification",
+      "label": "3D Depth Verification",
+      "tp": 19,
+      "fp": 11,
+      "tn": 49,
+      "fn": 41,
+      "precision": 0.6333,
+      "recall": 0.3167,
+      "f1_score": 0.4222,
+      "accuracy": 0.5667,
+      "avg_latency_ms": 1676.88,
+      "avg_fps": 0.6,
+      "false_alarms_per_hour": 1650.0,
+      "false_alarm_reduction_pct": 64.52
+    }
+  },
+  "limitations": [
+    "Single-frame spatial evaluation excludes temporal duration gating (3s-20s loitering filter), so brief walking-past-car moments count as single-frame proximity."
+  ]
+}
