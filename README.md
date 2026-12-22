@@ -9,6 +9,13 @@
 
 ---
 
+## Deployment and database
+
+- Frontend (Vercel): https://vehicleguardai.vercel.app
+- Backend (Render): https://vehicle-guard-ai.onrender.com
+- Supabase: The project and vehicle_guard schema have been created, but the database connection is not configured. Database persistence and retrieval are not yet operational.
+- Evidence snapshots and clips remain local; Supabase file storage is not configured.
+
 ## Overview
 
 **VEHICLE GUARD AI** is a local-first computer vision surveillance and analytics application designed to monitor parked vehicles across local webcams, browser-attached cameras (`getUserMedia`), authorized RTSP CCTV feeds, and uploaded surveillance videos. It detects pedestrians and vehicles (`YOLO11`), tracks persistent IDs across occlusions (`ByteTrack` + StrongSORT/OC-SORT-inspired association), identifies stationary parked vehicles, compares three spatial proximity strategies (**Fixed 2D Euclidean**, **Adaptive Perspective**, and **3D Relative Depth Verification** via `Intel/dpt-large`), and emits timestamped behavioral alerts without fabricating telemetry or inferring criminal intent.
